@@ -1,315 +1,438 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Muthayyub Mohd — Automation & BMS Engineer</title>
-  <meta name="description" content="Automation & BMS Engineer — EPMS, PLC, BMS, VFD, Control Panels, Pump Sets" />
-  <!-- Tailwind via CDN -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071321">
+  <meta name="description" content="Mohammed Muthayyub Multhani — Automation Engineer specialising in EPMS, PLC, SCADA, remote switching and industrial power automation.">
+  <title>Mohammed Muthayyub | Automation & Power Systems Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
   <style>
-    :root{
-      --accent: #0ea5a4;
-      --muted: #6b7280;
-      --card: #ffffff;
-      --bg: #f8fafc;
-    }
-    body{background:var(--bg);}
-    .glass{background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.5));backdrop-filter: blur(6px);} 
-    .shadow-soft{box-shadow: 0 6px 18px rgba(15,23,42,0.06);} 
+    :root{--navy:#071321;--navy2:#0b1d30;--panel:#10263b;--teal:#22d3c5;--cyan:#75e6dc;--ink:#102033;--muted:#64748b}
+    *{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:#f5f8fb;color:var(--ink)}
+    h1,h2,h3,h4,.display{font-family:'Manrope',sans-serif}
+    .container-xl{width:min(1160px,calc(100% - 40px));margin-inline:auto}
+    .nav-glass{background:rgba(7,19,33,.88);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.09)}
+    .hero-bg{background:radial-gradient(ellipse at 78% 28%,rgba(34,211,197,.16),transparent 30%),radial-gradient(ellipse at 12% 80%,rgba(35,99,150,.18),transparent 34%),linear-gradient(135deg,#06111e 0%,#0a1d30 58%,#102a3d 100%)}
+    .grid-pattern{background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px}
+    .eyebrow{letter-spacing:.19em;text-transform:uppercase;font-size:.69rem;font-weight:700;color:#0e9f98}
+    .eyebrow-light{color:var(--teal)}
+    .section-title{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.045em;font-weight:800}
+    .section-lead{color:#64748b;max-width:680px;line-height:1.8}
+    .glass-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px)}
+    .soft-card{background:#fff;border:1px solid #e7edf3;box-shadow:0 12px 35px rgba(16,32,51,.045);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+    .soft-card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(16,32,51,.10);border-color:#b7e8e3}
+    .project-image{height:220px;overflow:hidden;position:relative}
+    .project-image img,.gallery-image img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .soft-card:hover .project-image img,.gallery-item:hover img{transform:scale(1.06)}
+    .tag{display:inline-flex;align-items:center;border:1px solid #dce8ed;background:#f7fbfc;color:#355064;border-radius:999px;padding:6px 10px;font-size:11px;font-weight:700}
+    .dark-tag{border:1px solid rgba(117,230,220,.24);background:rgba(34,211,197,.08);color:#a9f4ed}
+    .teal-line{height:3px;width:48px;background:linear-gradient(90deg,var(--teal),transparent);border-radius:4px}
+    .timeline{position:relative}
+    .timeline:before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:1px;background:#cbd9e3}
+    .timeline-dot{position:absolute;left:3px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--teal);border:4px solid #d9f7f4;z-index:1}
+    .gallery-item{height:245px;position:relative;overflow:hidden;border-radius:18px;background:#dbe5eb}
+    .gallery-caption{position:absolute;inset:auto 0 0;padding:38px 18px 17px;color:white;background:linear-gradient(transparent,rgba(3,13,24,.88))}
+    .cert-art{height:150px;background:linear-gradient(135deg,#0b2033,#16475a);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .cert-art:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(117,230,220,.18);border-radius:50%;right:-50px;top:-90px;box-shadow:0 0 0 22px rgba(117,230,220,.035),0 0 0 48px rgba(117,230,220,.025)}
+    .btn-primary{background:var(--teal);color:#06202a;transition:all .2s ease}
+    .btn-primary:hover{background:#7ce9df;transform:translateY(-2px)}
+    .btn-outline{border:1px solid rgba(255,255,255,.28);color:#fff;transition:all .2s ease}
+    .btn-outline:hover{border-color:var(--teal);color:var(--teal)}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .mobile-menu{display:none}
+    .mobile-menu.open{display:block}
+    .partner-mark{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+    .stat-number{font-family:'Manrope';font-weight:800;letter-spacing:-.05em}
+    @media(max-width:767px){.container-xl{width:min(100% - 30px,1160px)}.hero-photo{max-width:310px;margin:auto}.gallery-item{height:220px}.project-image{height:195px}}
   </style>
+
+  <style id="premium-midnight-theme">
+    /* PREMIUM MIDNIGHT / ELECTRIC BLUE THEME */
+    :root{
+      --navy:#07111f;
+      --navy2:#0b1a2b;
+      --panel:#12243a;
+      --teal:#58a6ff;
+      --cyan:#9ac8ff;
+      --ink:#e8eef6;
+      --muted:#9aacc0;
+    }
+    body{background:#081321!important;color:#e8eef6!important}
+    header .nav-glass{background:rgba(5,14,26,.91)!important;border-color:rgba(148,177,211,.16)!important}
+    .hero-bg{
+      background:
+        radial-gradient(ellipse at 78% 24%,rgba(48,116,190,.24),transparent 32%),
+        radial-gradient(ellipse at 12% 82%,rgba(24,65,112,.25),transparent 36%),
+        linear-gradient(135deg,#050d18 0%,#0a192b 55%,#102944 100%)!important;
+    }
+    .gallery-item {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 16px;
+    background: #0b1220;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+    .grid-pattern{background-image:linear-gradient(rgba(148,177,211,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,177,211,.045) 1px,transparent 1px)!important}
+    /* All main content sections use dark layered surfaces, not white blocks */
+    #about,#projects,#gallery,#journey{background:#0b1929!important;color:#e8eef6!important}
+    #expertise,#technology,#certifications{background:#0e2033!important;color:#e8eef6!important}
+    #about .bg-slate-50{background:#12263b!important;border-color:#263d55!important}
+    .soft-card{background:linear-gradient(145deg,#14283e,#0f2033)!important;border:1px solid rgba(145,174,207,.16)!important;box-shadow:0 16px 40px rgba(0,0,0,.20)!important;color:#e8eef6!important}
+    .soft-card:hover{border-color:rgba(88,166,255,.55)!important;box-shadow:0 22px 50px rgba(0,0,0,.32)!important}
+    .section-title{color:#f1f5fb!important}
+    .section-lead,.text-slate-500,.text-slate-600,.text-slate-400{color:#a7b7c9!important}
+    .text-slate-700,.text-slate-800{color:#dce6f1!important}
+    .text-slate-300{color:#c0cede!important}
+    .text-teal-600,.text-teal-700{color:#75b7ff!important}
+    .text-teal-300,.text-teal-200{color:#9ac8ff!important}
+    .eyebrow{color:#82bdff!important}
+    .eyebrow-light{color:#9ac8ff!important}
+    .teal-line{background:linear-gradient(90deg,#58a6ff,transparent)!important}
+    .tag{background:#132940!important;border-color:#2b4560!important;color:#c7d8eb!important}
+    .dark-tag{background:rgba(88,166,255,.12)!important;border-color:rgba(88,166,255,.32)!important;color:#b8d9ff!important}
+    .btn-primary{background:linear-gradient(135deg,#69b2ff,#3988df)!important;color:#061321!important;box-shadow:0 8px 24px rgba(49,132,218,.22)!important}
+    .btn-primary:hover{background:linear-gradient(135deg,#91c7ff,#58a6ff)!important}
+    .btn-outline{border-color:rgba(165,193,225,.35)!important}
+    .btn-outline:hover{border-color:#75b7ff!important;color:#9ac8ff!important}
+    .partner-mark{border-color:rgba(145,174,207,.20)!important;background:rgba(255,255,255,.045)!important}
+    #projects .soft-card,#certifications .soft-card{background:linear-gradient(145deg,#152a40,#102136)!important}
+    #certifications .cert-art{background:radial-gradient(circle at 75% 15%,rgba(88,166,255,.3),transparent 34%),linear-gradient(135deg,#10233a,#183c60)!important}
+    #certifications .text-slate-500{color:#a7b7c9!important}
+    #certifications .text-slate-400{color:#91a6bd!important}
+    #journey .timeline:before{background:#35506b!important}
+    #journey .timeline-dot{background:#58a6ff!important;border-color:#203d5b!important}
+    #contact{background:linear-gradient(135deg,#050d18,#0b1b2d 65%,#102945)!important}
+    #contact .glass-card{background:rgba(17,39,61,.72)!important;border-color:rgba(145,174,207,.20)!important}
+    footer{background:#040b14!important;border-color:rgba(145,174,207,.14)!important}
+    .gallery-item{border:1px solid rgba(145,174,207,.16)!important}
+    @media(max-width:767px){
+      #about,#projects,#gallery,#journey{background:#0b1929!important}
+      #expertise,#technology,#certifications{background:#0e2033!important}
+    }
+  </style>
+
 </head>
-<body class="antialiased text-slate-800">
-  <!-- NAV -->
-  <header class="w-full fixed top-4 left-0 z-50">
-    <div class="max-w-5xl mx-auto px-4">
-      <nav class="glass rounded-2xl p-3 flex items-center justify-between shadow-soft">
-        <a href="#hero" class="flex items-center gap-3">
-          <img src="IMG_5218.JPG" alt="Muthayyub Mohd" class="w-10 h-10 rounded-lg object-cover" />
-          <div>
-            <div class="text-sm font-semibold">Muthayyub Mohd</div>
-            <div class="text-xs text-gray-500">Automation & BMS Engineer</div>
-          </div>
-        </a>
-        <div class="hidden md:flex items-center gap-6 text-sm">
-          <a href="#about" class="hover:text-teal-600">About</a>
-          <a href="#projects" class="hover:text-teal-600">Projects</a>
-          <a href="#skills" class="hover:text-teal-600">Skills</a>
-          <a href="#contact" class="hover:text-teal-600">Contact</a>
-          <a href="MUTHAYYUB.pdf" download class="ml-2 inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-teal-50 text-teal-700 border border-teal-100">Download CV</a>
-        </div>
-        <div class="md:hidden">
-          <button id="menuBtn" aria-label="Open menu" class="p-2 rounded-lg focus:outline-none"> 
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 6h18M3 12h18M3 18h18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
-          </button>
-        </div>
-      </nav>
+<body>
+  <!-- NAVIGATION -->
+  <header class="fixed top-0 left-0 right-0 z-50 px-3 pt-3">
+    <nav class="nav-glass container-xl rounded-2xl px-4 md:px-6 py-3 flex items-center justify-between text-white">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-teal-300 text-slate-950 flex items-center justify-center font-extrabold display">MM</div>
+        <div><div class="font-bold text-sm leading-tight">MOHAMMED MUTHAYYUB</div><div class="text-[10px] text-slate-400 tracking-[.16em] uppercase">Automation Engineer</div></div>
+      </a>
+      <div class="hidden lg:flex items-center gap-6 text-[13px] text-slate-300">
+        <a class="hover:text-teal-300" href="#about">About</a>
+        <a class="hover:text-teal-300" href="#expertise">Expertise</a>
+        <a class="hover:text-teal-300" href="#projects">Projects</a>
+        <a class="hover:text-teal-300" href="#gallery">Site Gallery</a>
+        <a class="hover:text-teal-300" href="#certifications">Certifications</a>
+        <a class="hover:text-teal-300" href="#contact">Contact</a>
+      </div>
+      <div class="hidden md:flex items-center gap-3">
+        <a href="/MUTHAYYUB_CV.pdf" download class="btn-primary rounded-xl px-4 py-2 text-xs font-bold inline-flex items-center gap-2"><i data-lucide="download" class="w-4 h-4"></i> Download CV</a>
+      </div>
+      <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-white/15" aria-label="Open navigation"><i data-lucide="menu"></i></button>
+    </nav>
+    <div id="mobileMenu" class="mobile-menu nav-glass container-xl mt-2 rounded-2xl p-4 text-white lg:hidden">
+      <div class="grid grid-cols-2 gap-4 text-sm">
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#projects">Projects</a><a href="#gallery">Site Gallery</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+        <a href="/MUTHAYYUB_CV.pdf" download class="text-teal-300">Download CV</a>
+      </div>
     </div>
   </header>
 
-  <!-- MOBILE MENU -->
-  <div id="mobileMenu" class="fixed inset-0 bg-black/30 hidden z-40">
-    <div class="absolute right-4 top-20 w-64 bg-white rounded-2xl p-4 shadow-lg">
-      <a href="#about" class="block py-2">About</a>
-      <a href="#projects" class="block py-2">Projects</a>
-      <a href="#skills" class="block py-2">Skills</a>
-      <a href="#contact" class="block py-2">Contact</a>
-    </div>
-  </div>
-
   <!-- HERO -->
-  <main class="pt-28">
-    <section id="hero" class="max-w-5xl mx-auto px-4 py-12 lg:py-20">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
-        <div>
-          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Hi, I’m <span class="text-teal-600">Muthayyub Mohd</span></h1>
-          <p class="mt-4 text-lg text-slate-700">Automation engineer currently working on the <span style="color:#0073AE; font-weight:bold;">Aramco Data Centre</span>
-— EPMS project in Dhahran. Experienced in Schneider M580 PLCs, Survalent SCADA, MOXA communication devices, power monitoring (PME), and switchgear integration. I design and implement EPMS/BMS solutions, perform system testing, and deliver commissioning & HMI/SCADA configurations.</p>
-
-          <div class="mt-6 flex gap-3">
-            <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-600 text-white font-medium shadow">Contact me</a>
-            <a href="#projects" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border text-slate-700">View projects</a>
+  <main>
+    <section id="home" class="hero-bg grid-pattern text-white min-h-[760px] pt-32 pb-20 relative overflow-hidden">
+      <div class="container-xl grid lg:grid-cols-[1.2fr_.8fr] gap-12 items-center relative z-10">
+        <div class="reveal">
+          <div class="inline-flex items-center gap-2 rounded-full border border-teal-300/25 bg-teal-300/10 px-4 py-2 text-[11px] tracking-[.13em] uppercase text-teal-100 font-bold mb-7">
+            <span class="w-2 h-2 rounded-full bg-teal-300 animate-pulse"></span> Industrial Automation · Saudi Arabia
           </div>
-
-          <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm text-gray-600">
-            <div class="p-3 bg-white rounded-lg shadow-soft">
-              <div class="font-semibold">Experience</div>
-              <div class="text-xs text-gray-500">Automation & BMS</div>
+          <p class="eyebrow eyebrow-light mb-4">Engineering reliable operations</p>
+          <h1 class="display text-5xl md:text-6xl xl:text-[68px] leading-[1.08] font-extrabold tracking-[-.055em]">Connecting power.<br><span class="text-teal-300">Controlling systems.</span><br>Delivering reliability.</h1>
+          <p class="text-slate-300 text-base md:text-lg leading-8 max-w-2xl mt-7">I’m <strong class="text-white">Mohammed Muthayyub Multhani</strong>, an Automation Engineer focused on industrial control systems, EPMS, PLC, SCADA integration and remote switching solutions across critical facilities and energy infrastructure.</p>
+          <div class="flex flex-wrap gap-3 mt-8">
+            <a href="#projects" class="btn-primary rounded-xl px-6 py-3.5 text-sm font-bold inline-flex items-center gap-2">Explore projects <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+            <a href="#contact" class="btn-outline rounded-xl px-6 py-3.5 text-sm font-semibold">Let’s connect</a>
+          </div>
+          <div class="mt-12 flex flex-wrap items-center gap-x-7 gap-y-4 text-xs text-slate-400">
+            <span class="inline-flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-teal-300"></i> Saudi Arabia</span>
+            <span class="inline-flex items-center gap-2"><i data-lucide="factory" class="w-4 h-4 text-teal-300"></i> Industrial & energy systems</span>
+            <span class="inline-flex items-center gap-2"><i data-lucide="briefcase-business" class="w-4 h-4 text-teal-300"></i> MAES · Nov 2023–Present</span>
+          </div>
+        </div>
+        <div class="hero-photo reveal">
+          <div class="relative max-w-[390px] mx-auto">
+            <div class="absolute -inset-5 rounded-[35px] border border-teal-300/20 rotate-6"></div>
+            <div class="absolute -inset-2 rounded-[30px] bg-teal-300/10 -rotate-3"></div>
+            <div class="relative rounded-[28px] overflow-hidden border border-white/15 bg-slate-800 shadow-2xl">
+              <!-- Replace IMG_5218.JPG with your preferred professional portrait -->
+              <img src="/IMG_7596.jpg"  alt="Professional portrait placeholder" class="w-full h-[440px] object-cover object-center">
+              <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-[#06111e] via-[#06111e]/75 to-transparent">
+                <p class="eyebrow eyebrow-light">Automation Engineer</p>
+                <h2 class="text-2xl font-extrabold mt-1">Mohammed Muthayyub</h2>
+                <p class="text-slate-300 text-sm mt-1">PLC · SCADA · EPMS · Remote Switching</p>
+              </div>
             </div>
-            <div class="p-3 bg-white rounded-lg shadow-soft">
-              <div class="font-semibold">Tools</div>
-              <div class="text-xs text-gray-500">PLC · Survalent · PME</div>
-            </div>
-            <div class="p-3 bg-white rounded-lg shadow-soft">
-              <div class="font-semibold">Systems</div>
-              <div class="text-xs text-gray-500">EPMS · BMS · HMI</div>
-            </div>
-           <div class="p-3 bg-white rounded-lg shadow-soft"> <div class="font-semibold">Testing And Commissioning</div> 
+            <div class="absolute -left-8 bottom-14 glass-card rounded-2xl p-4 hidden sm:block">
             </div>
           </div>
         </div>
+      </div>
+      <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-teal-300/50 to-transparent"></div>
+    </section>
 
-        <div class="flex justify-center lg:justify-end">
-          <div class="w-full max-w-md p-6 rounded-2xl shadow-soft glass">
-            <img src="IMG_5218.JPG" alt="Muthayyub Mohd" class="w-32 h-32 rounded-lg object-cover mx-auto shadow" />
-            <h3 class="mt-4 text-center text-lg font-semibold">Available for new projects</h3>
-            <p class="mt-2 text-center text-sm text-gray-600">I design and deliver automation solutions and integrate EPMS for large facilities.</p>
-            <ul class="mt-4 space-y-2 text-sm">
-              <li class="flex items-start gap-2"><span class="mt-0.5 text-teal-600">●</span> PLC & DDC programming</li>
-              <li class="flex items-start gap-2"><span class="mt-0.5 text-teal-600">●</span> EPMS & Survalent dashboards</li>
-              <li class="flex items-start gap-2"><span class="mt-0.5 text-teal-600">●</span> BMS HVAC</li>
-            </ul>
-            <div class="mt-4 grid grid-cols-2 gap-2">
-              <a href="#contact" class="text-center py-2 rounded-lg border">Get a quote</a>
-              <a href="#projects" class="text-center py-2 rounded-lg bg-teal-50 text-teal-700">See work</a>
-            </div>
-          </div>
+    <!-- PARTNER / CREDENTIAL STRIP -->
+    <section class="bg-[#0b1d30] text-white border-t border-white/10">
+      <div class="container-xl py-7 grid md:grid-cols-[1fr_auto] gap-6 items-center">
+        <div><p class="text-[10px] uppercase tracking-[.2em] text-slate-400 font-bold">Professional affiliation</p><p class="text-sm md:text-base text-slate-200 mt-1">Automation Engineer at <strong class="text-white">M. Advanced Energy Systems (MAES)</strong></p></div>
+        <div class="partner-mark rounded-xl px-5 py-3 flex items-center gap-4">
+          <div class="text-right"><p class="text-[9px] tracking-[.16em] uppercase text-slate-400">Partner company</p><p class="font-extrabold text-lg tracking-tight">SCHNEIDER <span class="text-teal-300">ELECTRIC</span></p></div>
+          <div class="w-px h-9 bg-white/15"></div><span class="text-xs text-slate-300 max-w-[120px] leading-4">MAES · Schneider Electric Partner</span>
         </div>
       </div>
     </section>
 
     <!-- ABOUT -->
-    <section id="about" class="max-w-5xl mx-auto px-4 py-12">
-      <div class="bg-white rounded-2xl p-8 shadow-soft">
-        <h2 class="text-2xl font-bold">About</h2>
-        <p class="mt-4 text-gray-600">I am an experienced automation and BMS engineer with hands-on experience in PLC programming, EPMS integration, Survalent graphics, power monitoring using PME. I focus on reliable, maintainable industrial solutions and end-to-end delivery from design to commissioning.</p>
-
-        <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div class="p-4 rounded-lg border">
-            <div class="text-xs text-gray-500">Years</div>
-            <div class="font-semibold">3+ years</div>
-          </div>
-          <div class="p-4 rounded-lg border">
-            <div class="text-xs text-gray-500">Industries</div>
-            <div class="font-semibold">Data Centers · Buildings · Manufacturing</div>
-          </div>
-          <div class="p-4 rounded-lg border">
-            <div class="text-xs text-gray-500">Role Types</div>
-            <div class="font-semibold">Automation Engineer · Testing & Commissioning · </div>
+    <section id="about" class="py-24 bg-white">
+      <div class="container-xl grid lg:grid-cols-[.8fr_1.2fr] gap-14 items-start">
+        <div class="reveal"><p class="eyebrow">01 / Professional profile</p><h2 class="section-title mt-4">Engineering with a focus on <span class="text-teal-600">reliability.</span></h2><div class="teal-line mt-6"></div></div>
+        <div class="reveal">
+          <p class="text-slate-600 leading-8 text-lg">I am an Electronics and Communication Engineering graduate working in industrial automation and power control systems. At M. Advanced Energy Systems, I contribute to automation projects involving electrical power monitoring, PLC configuration, SCADA integration, remote switching, communication networks and site testing.</p>
+          <p class="text-slate-500 leading-8 mt-5">My project experience includes data centre EPMS upgrades and remote switching systems for major industrial and gas facilities. I enjoy working across the engineering lifecycle — understanding system requirements, configuring controllers and HMI/SCADA platforms, troubleshooting communication and validating field-to-control-room operations.</p>
+          <div class="grid sm:grid-cols-3 gap-3 mt-8">
+            <div class="rounded-2xl bg-slate-50 border border-slate-100 p-5"><p class="text-xs text-slate-500">Current organisation</p><p class="font-bold mt-2">MAES</p><p class="text-xs text-slate-500 mt-1">Saudi Arabia</p></div>
+            <div class="rounded-2xl bg-slate-50 border border-slate-100 p-5"><p class="text-xs text-slate-500">Specialisation</p><p class="font-bold mt-2">PLC / SCADA</p><p class="text-xs text-slate-500 mt-1">EPMS & control</p></div>
+            <div class="rounded-2xl bg-slate-50 border border-slate-100 p-5"><p class="text-xs text-slate-500">Education</p><p class="font-bold mt-2">B.Tech ECE</p><p class="text-xs text-slate-500 mt-1">SR University</p></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-  <!-- REAL-TIME PROJECTS -->
-<section id="projects" class="max-w-5xl mx-auto px-4 py-12">
-  <h2 class="text-2xl font-bold">Real-Time Projects</h2>
-  <p class="mt-2 text-sm text-gray-500">Hands-on automation and monitoring projects executed across data centers and industrial sites.</p>
-
-  <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-
-    <!-- Project 1 -->
-    <div class="bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-      <h3 class="text-lg font-semibold text-teal-700">Aramco Data Centre — EPMS Implementation</h3>
-      <p class="mt-2 text-sm text-gray-600">Configured and commissioned the complete EPMS system integrating Schneider <strong>M580 PLC</strong>, <strong>Survalent SCADA</strong>, and <strong>Power Monitoring Expert (PME)</strong> for real-time power monitoring and reporting.</p>
-      <ul class="mt-3 text-sm text-gray-500 list-disc list-inside">
-        <li>Integrated MOXA serial-to-Ethernet gateways</li>
-        <li>Developed Survalent HMI dashboards and alarms</li>
-        <li>Performed switchgear data acquisition and testing</li>
-      </ul>
-    </div>
-
-    <!-- Project 2 -->
-    <div class="bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-      <h3 class="text-lg font-semibold text-teal-700">Building Management System (BMS) — HVAC</h3>
-      <p class="mt-2 text-sm text-gray-600">Designed and programmed BMS control logic using <strong>DDC panels</strong> for HVAC, and VFD-based systems ensuring efficient energy use and comfort control.</p>
-      <ul class="mt-3 text-sm text-gray-500 list-disc list-inside">
-        <li>Integrated field sensors and actuators</li>
-        <li>Configured Modbus & BACnet communications</li>
-        <li>Tested and commissioned system-level operations</li>
-      </ul>
-    </div>
-
-    <!-- Project 3 -->
-    <div class="bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-      <h3 class="text-lg font-semibold text-teal-700">Power Monitoring & Analytics — PME Dashboards</h3>
-      <p class="mt-2 text-sm text-gray-600">Developed customized <strong>PME dashboards</strong> for real-time monitoring of electrical parameters, energy reports, and event logs for predictive maintenance.</p>
-      <ul class="mt-3 text-sm text-gray-500 list-disc list-inside">
-        <li>Configured power meters and communication protocols</li>
-        <li>Created user dashboards for operations team</li>
-        <li>Automated alarm reports via PME</li>
-      </ul>
-    </div>
-
-    <!-- Project 4 -->
-    <div class="bg-white rounded-2xl p-6 shadow-soft hover:shadow-lg transition">
-      <h3 class="text-lg font-semibold text-teal-700">Switchgear Automation — Commissioning & Integration</h3>
-      <p class="mt-2 text-sm text-gray-600">Led switchgear automation and interlocking using PLC logic and SCADA visualization, ensuring operational reliability and redundancy.</p>
-      <ul class="mt-3 text-sm text-gray-500 list-disc list-inside">
-        <li>PLC logic validation and FAT/SAT testing</li>
-        <li>Panel wiring verification and troubleshooting</li>
-        <li>Coordinated between LV/MV systems for full integration</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-
-    <!-- SKILLS -->
-    <section id="skills" class="max-w-5xl mx-auto px-4 py-12">
-      <h2 class="text-2xl font-bold">Skills & tools</h2>
-      <div class="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4">
-        <div class="bg-white p-6 rounded-2xl shadow-soft">
-          <h4 class="font-semibold">Engineering</h4>
-          <ul class="mt-3 text-sm text-gray-600 space-y-2">
-            <li>PLC Programming ,Scada Integration</li>
-            <li>DDC & BMS Integration</li>
-            <li>EPMS & Survalent</li>
-          </ul>
+    <!-- EXPERTISE -->
+    <section id="expertise" class="py-24 bg-[#f3f7f9]">
+      <div class="container-xl">
+        <div class="max-w-2xl reveal"><p class="eyebrow">02 / Core expertise</p><h2 class="section-title mt-4">Integrated capabilities for <span class="text-teal-600">critical systems.</span></h2><p class="section-lead mt-5">A practical engineering skill set across control, monitoring, visualisation and industrial communication.</p></div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+          <article class="soft-card rounded-2xl p-7 reveal"><div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><i data-lucide="cpu"></i></div><h3 class="font-extrabold text-lg mt-5">PLC & Control Systems</h3><p class="text-sm text-slate-500 leading-6 mt-2">Controller configuration, PLC logic, I/O validation, troubleshooting and integration.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tag">Schneider M580</span><span class="tag">Beckhoff</span><span class="tag">Siemens</span></div></article>
+          <article class="soft-card rounded-2xl p-7 reveal"><div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><i data-lucide="monitor"></i></div><h3 class="font-extrabold text-lg mt-5">SCADA & HMI</h3><p class="text-sm text-slate-500 leading-6 mt-2">Operator graphics, alarm and status visualisation, telemetry and control-room integration.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tag">Survalent</span><span class="tag">ZENON</span><span class="tag">InTouch</span></div></article>
+          <article class="soft-card rounded-2xl p-7 reveal"><div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><i data-lucide="zap"></i></div><h3 class="font-extrabold text-lg mt-5">EPMS & Power Monitoring</h3><p class="text-sm text-slate-500 leading-6 mt-2">Electrical monitoring systems, meter integration, power data visualisation and reporting.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tag">PME</span><span class="tag">Power meters</span><span class="tag">Energy data</span></div></article>
+          <article class="soft-card rounded-2xl p-7 reveal"><div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><i data-lucide="radio-tower"></i></div><h3 class="font-extrabold text-lg mt-5">Remote Switching</h3><p class="text-sm text-slate-500 leading-6 mt-2">Remote operation integration, command/status validation and PLC-SCADA coordination.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tag">Beckhoff</span><span class="tag">ZENON</span><span class="tag">Switchgear</span></div></article>
+          <article class="soft-card rounded-2xl p-7 reveal"><div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><i data-lucide="network"></i></div><h3 class="font-extrabold text-lg mt-5">Industrial Networking</h3><p class="text-sm text-slate-500 leading-6 mt-2">Industrial device connectivity, serial/Ethernet gateways and communication troubleshooting.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tag">MOXA</span><span class="tag">Ethernet</span><span class="tag">Modbus</span></div></article>
+          <article class="soft-card rounded-2xl p-7 reveal"><div class="w-12 h-12 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center"><i data-lucide="clipboard-check"></i></div><h3 class="font-extrabold text-lg mt-5">Testing & Commissioning</h3><p class="text-sm text-slate-500 leading-6 mt-2">System checks, point-to-point verification, functional testing and site troubleshooting.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tag">I/O checks</span><span class="tag">FAT / SAT</span><span class="tag">Site testing</span></div></article>
         </div>
-        <div class="bg-white p-6 rounded-2xl shadow-soft">
-          <h4 class="font-semibold">Power & Monitoring</h4>
-          <ul class="mt-3 text-sm text-gray-600 space-y-2">
-            <li>PME dashboards </li>
-            <li>Power Monitoring Expert (PME) for real-time power monitoring and energy management.</li>
-            <li>Energy reporting & trends</li>
-          </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS DELIVERED -->
+    <section id="projects" class="py-24 bg-white">
+      <div class="container-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+          <div><p class="eyebrow">03 / Selected project experience</p><h2 class="section-title mt-4">Projects & systems <span class="text-teal-600">delivered.</span></h2><p class="section-lead mt-4">Selected project engagements and technical scope based on my professional experience.</p></div>
+          <div class="text-sm text-slate-500 max-w-xs">Project details are presented at a high level. Site-specific confidential information is intentionally not disclosed.</div>
         </div>
-        <div class="bg-white p-6 rounded-2xl shadow-soft">
-          <h4 class="font-semibold">Softwares</h4>
-          <ul class="mt-3 text-sm text-gray-600 space-y-2">
-            <li>Schnieder Control Expert</li>
-             <li>Siemens S7300 & S71200</li>
-            <li>Allen Bradely,Delta</li>
-            <li>BMS/HVAC Integartion</li>
-            <li>Power Monitoring Expert</li>
-            <li>Network Troubleshooting</li>
-            <li>HMI Design</li>
-          </ul>
+        <div class="grid md:grid-cols-2 gap-6 mt-12">
+          <article class="soft-card rounded-2xl overflow-hidden reveal">
+            <div class="project-image"><img src="/dc.jpeg" alt="Modern data centre building placeholder"><div class="absolute top-4 left-4"><span class="dark-tag rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider">Data centre · EPMS</span></div></div>
+            <div class="p-7"><p class="text-xs text-teal-700 font-bold tracking-widest uppercase">Project 01 · Dhahran</p><h3 class="text-xl font-extrabold mt-2">Aramco Data Centre — EPMS Software Upgrade</h3><p class="text-sm text-slate-500 leading-7 mt-3">Worked on an Electrical Power Monitoring System software upgrade supporting monitoring of electrical systems and power meters.</p><div class="mt-5"><p class="text-[10px] uppercase tracking-widest font-bold text-slate-400 mb-2">Technology environment</p><div class="flex flex-wrap gap-2"><span class="tag">Schneider Modicon M580</span><span class="tag">Survalent SCADA</span><span class="tag">Power Monitoring Expert</span></div></div><ul class="text-sm text-slate-600 mt-5 space-y-2"><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>EPMS integration and system upgrade activities</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>Power meter data acquisition and monitoring</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>SCADA configuration, testing and integration support</li></ul></div>
+          </article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal">
+            <div class="project-image"><img src="/haradh.jpeg" alt="Industrial gas processing facility placeholder"><div class="absolute top-4 left-4"><span class="dark-tag rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider">Gas plant · Remote switching</span></div></div>
+            <div class="p-7"><p class="text-xs text-teal-700 font-bold tracking-widest uppercase">Project 02 · Hawiyah</p><h3 class="text-xl font-extrabold mt-2">Aramco Hawiyah NGL — Remote Switching</h3><p class="text-sm text-slate-500 leading-7 mt-3">Contributed to remote switching system implementation, PLC configuration, SCADA integration and system testing.</p><div class="mt-5"><p class="text-[10px] uppercase tracking-widest font-bold text-slate-400 mb-2">Technology environment</p><div class="flex flex-wrap gap-2"><span class="tag">Beckhoff PLC</span><span class="tag">COPA-DATA ZENON</span><span class="tag">SCADA / HMI</span></div></div><ul class="text-sm text-slate-600 mt-5 space-y-2"><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>Remote switching implementation support</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>PLC and HMI/SCADA configuration</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>System testing and commissioning activities</li></ul></div>
+          </article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal">
+            <div class="project-image"><img src="/haw.jpeg" alt="Industrial power plant equipment placeholder"><div class="absolute top-4 left-4"><span class="dark-tag rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider">Industrial · Remote switching</span></div></div>
+            <div class="p-7"><p class="text-xs text-teal-700 font-bold tracking-widest uppercase">Project 03 · Shedgum</p><h3 class="text-xl font-extrabold mt-2">Aramco Shedgum Gas Plant — Remote Switching</h3><p class="text-sm text-slate-500 leading-7 mt-3">Supported remote switching integration, PLC and SCADA configuration, communication testing and commissioning activities.</p><div class="mt-5"><p class="text-[10px] uppercase tracking-widest font-bold text-slate-400 mb-2">Technology environment</p><div class="flex flex-wrap gap-2"><span class="tag">Beckhoff PLC</span><span class="tag">COPA-DATA</span><span class="tag">Industrial networks</span></div></div><ul class="text-sm text-slate-600 mt-5 space-y-2"><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>Remote switching integration support</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>Communication checks and troubleshooting</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>SCADA testing and commissioning</li></ul></div>
+          </article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal">
+            <div class="project-image"><img src="/shed.jpeg" alt="Energy infrastructure placeholder"><div class="absolute top-4 left-4"><span class="dark-tag rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-wider">Gas plant · System upgrade</span></div></div>
+            <div class="p-7"><p class="text-xs text-teal-700 font-bold tracking-widest uppercase">Project 04 · Haradh</p><h3 class="text-xl font-extrabold mt-2">Aramco Haradh Gas Plant — Remote Switching Upgrade</h3><p class="text-sm text-slate-500 leading-7 mt-3">Worked on remote switching system upgrades, controller integration, communication networks and SCADA testing and commissioning.</p><div class="mt-5"><p class="text-[10px] uppercase tracking-widest font-bold text-slate-400 mb-2">Technology environment</p><div class="flex flex-wrap gap-2"><span class="tag">Beckhoff PLC</span><span class="tag">COPA-DATA ZENON</span><span class="tag">Communication networks</span></div></div><ul class="text-sm text-slate-600 mt-5 space-y-2"><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>Controller and network integration</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>SCADA system testing</li><li class="flex gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-teal-600 shrink-0 mt-0.5"></i>Upgrade and commissioning support</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERABLES -->
+    <section class="py-20 bg-[#081827] text-white">
+      <div class="container-xl">
+        <div class="grid lg:grid-cols-[.8fr_1.2fr] gap-12 items-center">
+          <div class="reveal"><p class="eyebrow eyebrow-light">04 / Project contribution</p><h2 class="section-title mt-4">From engineering scope to <span class="text-teal-300">site execution.</span></h2><p class="text-slate-400 leading-7 mt-5">Typical workstreams represented across the project engagements listed above.</p></div>
+          <div class="grid sm:grid-cols-2 gap-4 reveal">
+            <div class="glass-card rounded-2xl p-6"><i data-lucide="workflow" class="text-teal-300 w-6 h-6"></i><h3 class="font-bold mt-4">PLC & controller integration</h3><p class="text-xs text-slate-400 mt-2 leading-6">Configuration support, logic validation and controller connectivity.</p></div>
+            <div class="glass-card rounded-2xl p-6"><i data-lucide="monitor-dot" class="text-teal-300 w-6 h-6"></i><h3 class="font-bold mt-4">SCADA / HMI integration</h3><p class="text-xs text-slate-400 mt-2 leading-6">Operator interface, status indication, alarms and control integration.</p></div>
+            <div class="glass-card rounded-2xl p-6"><i data-lucide="cable" class="text-teal-300 w-6 h-6"></i><h3 class="font-bold mt-4">Field communication</h3><p class="text-xs text-slate-400 mt-2 leading-6">Device connectivity, network checks and communication troubleshooting.</p></div>
+            <div class="glass-card rounded-2xl p-6"><i data-lucide="clipboard-check" class="text-teal-300 w-6 h-6"></i><h3 class="font-bold mt-4">Testing & commissioning</h3><p class="text-xs text-slate-400 mt-2 leading-6">Functional checks, signal verification and site commissioning support.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section id="technology" class="py-24 bg-[#f3f7f9]">
+      <div class="container-xl">
+        <div class="reveal"><p class="eyebrow">05 / Technology stack</p><h2 class="section-title mt-4">Platforms, tools & <span class="text-teal-600">technologies.</span></h2><p class="section-lead mt-4">A selection of engineering platforms and software listed in my professional CV and project experience.</p></div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
+          <div class="soft-card rounded-2xl p-6 reveal"><div class="text-xs font-bold uppercase tracking-widest text-teal-700">01 · PLC</div><h3 class="font-extrabold text-lg mt-3">Controllers</h3><ul class="mt-5 space-y-3 text-sm text-slate-600"><li>Schneider Modicon M580</li><li>Beckhoff TwinCAT 3</li><li>Siemens S7-300 / S7-1200</li><li>Delta DVP Series</li><li>Mitsubishi PLC</li><li>Allen-Bradley MicroLogix</li><li>ABB PLC</li></ul></div>
+          <div class="soft-card rounded-2xl p-6 reveal"><div class="text-xs font-bold uppercase tracking-widest text-teal-700">02 · SCADA</div><h3 class="font-extrabold text-lg mt-3">Visualisation</h3><ul class="mt-5 space-y-3 text-sm text-slate-600"><li>Survalent SCADA</li><li>COPA-DATA ZENON</li><li>Wonderware InTouch</li><li>Siemens WinCC</li><li>Delta HMI</li><li>Siemens HMI</li></ul></div>
+          <div class="soft-card rounded-2xl p-6 reveal"><div class="text-xs font-bold uppercase tracking-widest text-teal-700">03 · Power</div><h3 class="font-extrabold text-lg mt-3">Monitoring</h3><ul class="mt-5 space-y-3 text-sm text-slate-600"><li>Power Monitoring Expert</li><li>EPMS integration</li><li>Power meter connectivity</li><li>Energy monitoring</li><li>Electrical system status</li></ul></div>
+          <div class="soft-card rounded-2xl p-6 reveal"><div class="text-xs font-bold uppercase tracking-widest text-teal-700">04 · Drives & tools</div><h3 class="font-extrabold text-lg mt-3">Other platforms</h3><ul class="mt-5 space-y-3 text-sm text-slate-600"><li>Allen-Bradley VFD</li><li>ABB VFD</li><li>Schneider EcoStruxure</li><li>Simatic Manager</li><li>TIA Portal</li><li>GX Works2 / WPLSoft</li><li>RSLogix 500</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SITE GALLERY -->
+    <section id="gallery" class="py-24 bg-white">
+      <div class="container-xl">
+        <div class="flex flex-col md:flex-row md:justify-between md:items-end gap-5 reveal">
+          <div><p class="eyebrow">06 / Engineering in the field</p><h2 class="section-title mt-4">Site & engineering <span class="text-teal-600">gallery.</span></h2><p class="section-lead mt-4">Visual placeholders for project environments, equipment and engineering activities. Replace these with your own approved site photographs.</p></div>
+          <span class="tag self-start">PLACEHOLDER IMAGES — REPLACE BEFORE PUBLISHING</span>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7584.jpg" alt="Industrial control panel placeholder"><div class="gallery-caption"><p class="font-bold">Beckhoff Automation</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7585.jpg" alt="Engineering technician placeholder"><div class="gallery-caption"><p class="font-bold">Participated in client meetings, technical discussions, and project progress reviews.</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7586.jpg" alt="Power infrastructure placeholder"><div class="gallery-caption"><p class="font-bold">Aramco Data Centre</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7587.PNG" alt="Industrial electrical equipment placeholder"><div class="gallery-caption"><p class="font-bold">SEL Training</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7588.PNG" alt="Industrial engineering work placeholder"><div class="gallery-caption"><p class="font-bold">certificate of participation from SEL (Schweitzer Engineering Laboratories) </p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7589.PNG" alt="Industrial facility placeholder"><div class="gallery-caption"><p class="font-bold">Client meeting with Al Asala University’s Procurement Team.</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7590.jpg" alt="Industrial control panel placeholder"><div class="gallery-caption"><p class="font-bold">Testing & Commissioning</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7591.PNG" alt="Engineering technician placeholder"><div class="gallery-caption"><p class="font-bold">Beckhoff Training – Dubai, UAE |</p></p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7592.PNG" alt="Power infrastructure placeholder"><div class="gallery-caption"><p class="font-bold">Beckhoff Automation Training – Dubai, UAE |</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7593.PNG" alt="Industrial electrical equipment placeholder"><div class="gallery-caption"><p class="font-bold">Appreciative Gesture from Saudi Aramco</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/D8603D2F-6AFC-4855-98A6-02FB196835F5.JPG" alt="Industrial engineering work placeholder"><div class="gallery-caption"><p class="font-bold">Engineering Execution</p></div></div>
+          <div class="gallery-item gallery-item reveal"><img src="/IMG_7594.jpg" alt="Industrial facility placeholder"><div class="gallery-caption"><p class="font-bold">SEL Meeting</p></div></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="py-24 bg-[#f3f7f9]">
+      <div class="container-xl">
+        <div class="reveal"><p class="eyebrow">07 / Professional development</p><h2 class="section-title mt-4">Licenses & <span class="text-teal-600">certifications.</span></h2><p class="section-lead mt-4">Training and credentials listed in my CV. Certificate artwork below is illustrative — replace with scans or photographs of the original certificates.</p></div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+          <article class="soft-card rounded-2xl overflow-hidden reveal"><div class="cert-art"><div class="relative z-10 text-center text-white"><i data-lucide="shield-check" class="w-10 h-10 text-teal-300 mx-auto"></i><p class="text-[10px] tracking-[.2em] mt-3 text-teal-100">TRAINING CERTIFICATE</p><p class="font-extrabold text-lg mt-1">SEL RTAC</p></div></div><div class="p-6"><p class="text-xs text-teal-700 font-bold uppercase tracking-widest">Schweitzer Engineering Laboratories</p><h3 class="font-extrabold mt-2">SEL RTAC Training</h3><p class="text-sm text-slate-500 mt-2 leading-6">Real-Time Automation Controller training certificate — Saudi Arabia.</p><a class="inline-flex items-center gap-2 text-xs font-bold text-teal-700 mt-5 hover:text-teal-900" href="https://drive.google.com/file/d/14o4nlZLh8mF9jOxG1OvI5ZzDEFC_HjaJ/view?usp=drive_link" target="_blank" rel="noopener">View certificate <i data-lucide="external-link" class="w-3 h-3"></i></a></div></article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal"><div class="cert-art"><div class="relative z-10 text-center text-white"><i data-lucide="cpu" class="w-10 h-10 text-teal-300 mx-auto"></i><p class="text-[10px] tracking-[.2em] mt-3 text-teal-100">TRAINING CERTIFICATE</p><p class="font-extrabold text-lg mt-1">BECKHOFF</p></div></div><div class="p-6"><p class="text-xs text-teal-700 font-bold uppercase tracking-widest">Beckhoff Automation · Dubai, UAE</p><h3 class="font-extrabold mt-2">TwinCAT 3 PLC Programming</h3><p class="text-sm text-slate-500 mt-2 leading-6">TwinCAT 3 PLC programming training / certification.</p><a class="inline-flex items-center gap-2 text-xs font-bold text-teal-700 mt-5 hover:text-teal-900" href="https://drive.google.com/file/d/1BEaT7A9f7fZ2mbCfj4rfFU4hJEyjEgr4/view?usp=drive_link" target="_blank" rel="noopener">View certificate <i data-lucide="external-link" class="w-3 h-3"></i></a></div></article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal"><div class="cert-art"><div class="relative z-10 text-center text-white"><i data-lucide="file-check-2" class="w-10 h-10 text-teal-300 mx-auto"></i><p class="text-[10px] tracking-[.2em] mt-3 text-teal-100">COURSE CREDENTIAL</p><p class="font-extrabold text-lg mt-1">OMRON PLC</p></div></div><div class="p-6"><p class="text-xs text-teal-700 font-bold uppercase tracking-widest">Automation Community</p><h3 class="font-extrabold mt-2">Omron PLC Training</h3><p class="text-sm text-slate-500 mt-2 leading-6">PLC training course using CX-Programmer. Credential ID: 3fdbe22ee5014bbb.</p><a class="inline-flex items-center gap-2 text-xs font-bold text-teal-700 mt-5 hover:text-teal-900" href="https://learn.automationcommunity.com/tutor-certificate?cert_hash=3fdbe22ee5014bbb" target="_blank" rel="noopener">Verify credential <i data-lucide="external-link" class="w-3 h-3"></i></a></div></article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal"><div class="cert-art"><div class="relative z-10 text-center text-white"><i data-lucide="settings" class="w-10 h-10 text-teal-300 mx-auto"></i><p class="text-[10px] tracking-[.2em] mt-3 text-teal-100">COURSE CREDENTIAL</p><p class="font-extrabold text-lg mt-1">SIEMENS</p></div></div><div class="p-6"><p class="text-xs text-teal-700 font-bold uppercase tracking-widest">Automation Community</p><h3 class="font-extrabold mt-2">Siemens Automation</h3><p class="text-sm text-slate-500 mt-2 leading-6">Automation training credential. ID: 61235be293797e65.</p><a class="inline-flex items-center gap-2 text-xs font-bold text-teal-700 mt-5 hover:text-teal-900" href="https://learn.automationcommunity.com/tutor-certificate/?cert_hash=61235be293797e65" target="_blank" rel="noopener">Verify credential <i data-lucide="external-link" class="w-3 h-3"></i></a></div></article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal"><div class="cert-art"><div class="relative z-10 text-center text-white"><i data-lucide="sliders-horizontal" class="w-10 h-10 text-teal-300 mx-auto"></i><p class="text-[10px] tracking-[.2em] mt-3 text-teal-100">COURSE CREDENTIAL</p><p class="font-extrabold text-lg mt-1">ALLEN-BRADLEY</p></div></div><div class="p-6"><p class="text-xs text-teal-700 font-bold uppercase tracking-widest">Automation Community</p><h3 class="font-extrabold mt-2">Allen-Bradley Automation</h3><p class="text-sm text-slate-500 mt-2 leading-6">Automation training credential. ID: 16fcb202dcfd8799.</p><a class="inline-flex items-center gap-2 text-xs font-bold text-teal-700 mt-5 hover:text-teal-900" href="https://learn.automationcommunity.com/tutor-certificate?cert_hash=16fcb202dcfd8799" target="_blank" rel="noopener">Verify credential <i data-lucide="external-link" class="w-3 h-3"></i></a></div></article>
+          <article class="soft-card rounded-2xl overflow-hidden reveal"><div class="cert-art"><div class="relative z-10 text-center text-white"><i data-lucide="monitor-cog" class="w-10 h-10 text-teal-300 mx-auto"></i><p class="text-[10px] tracking-[.2em] mt-3 text-teal-100">COURSE CREDENTIAL</p><p class="font-extrabold text-lg mt-1">INTOUCH SCADA</p></div></div><div class="p-6"><p class="text-xs text-teal-700 font-bold uppercase tracking-widest">Automation Community</p><h3 class="font-extrabold mt-2">InTouch SCADA</h3><p class="text-sm text-slate-500 mt-2 leading-6">SCADA training credential. ID: f3d6668a9fcd5c7e.</p><a class="inline-flex items-center gap-2 text-xs font-bold text-teal-700 mt-5 hover:text-teal-900" href="https://learn.automationcommunity.com/tutor-certificate?cert_hash=f3d6668a9fcd5c7e" target="_blank" rel="noopener">Verify credential <i data-lucide="external-link" class="w-3 h-3"></i></a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAREER -->
+    <section id="journey" class="py-24 bg-white">
+      <div class="container-xl grid lg:grid-cols-[.8fr_1.2fr] gap-14">
+        <div class="reveal"><p class="eyebrow">08 / Career journey</p><h2 class="section-title mt-4">Building practical <span class="text-teal-600">engineering experience.</span></h2><p class="section-lead mt-5">My professional path is centred on industrial control, automation integration and field execution.</p></div>
+        <div class="timeline pl-10 reveal">
+          <div class="relative pb-12"><span class="timeline-dot"></span><p class="text-xs uppercase tracking-widest text-teal-700 font-bold">November 2023 — Present</p><h3 class="text-xl font-extrabold mt-2">Automation Engineer</h3><p class="font-semibold text-slate-600 mt-1">M. Advanced Energy Systems (MAES) · Saudi Arabia</p><p class="text-sm text-slate-500 leading-7 mt-3">Contributing to industrial automation and power system projects, including EPMS software upgrade and remote switching engagements. Working with PLC, SCADA/HMI, power monitoring and industrial communication technologies.</p><div class="flex flex-wrap gap-2 mt-4"><span class="tag">EPMS</span><span class="tag">PLC</span><span class="tag">SCADA</span><span class="tag">Commissioning</span></div></div>
+          <div class="relative"><span class="timeline-dot"></span><p class="text-xs uppercase tracking-widest text-teal-700 font-bold">Academic foundation</p><h3 class="text-xl font-extrabold mt-2">Bachelor of Technology — Electronics & Communication Engineering</h3><p class="font-semibold text-slate-600 mt-1">SR University · JNTU, Hyderabad, Telangana, India</p><p class="text-sm text-slate-500 leading-7 mt-3">Undergraduate engineering education providing a foundation in electronics, communication and control-related disciplines.</p></div>
         </div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    
-<!-- CONTACT -->
-<section id="contact" class="max-w-5xl mx-auto px-4 py-12">
-  <div class="bg-white rounded-2xl p-8 shadow-soft">
-    <h2 class="text-2xl font-bold">Contact</h2>
-    <p class="mt-2 text-sm text-gray-500">Want to work together or need a quote? Reach out below.</p>
-
-    <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
-      <div class="p-4 rounded-lg border">
-        <div class="text-xs text-gray-500">Email</div>
-        <div class="font-semibold">mohdmuthayyub@gmail.com</div>
-        <div class="mt-4 text-xs text-gray-500">Phone</div>
-        <div class="font-semibold">+966 591130796</div>
-        <div class="mt-4 text-xs text-gray-500">Location</div>
-        <div class="font-semibold">Saudi Arabia</div>
-      </div>
-
-      <!-- ✅ Formspree Contact Form -->
-      <form id="contactForm" action="https://formspree.io/f/xanppvwe" method="POST" class="bg-gray-50 p-4 rounded-lg">
-        <label class="block text-xs text-gray-500">Your name</label>
-        <input name="name" class="w-full mt-2 p-2 rounded-md border" placeholder="Name" required />
-
-        <label class="block mt-3 text-xs text-gray-500">Email</label>
-        <input type="email" name="email" class="w-full mt-2 p-2 rounded-md border" placeholder="Email" required />
-
-        <label class="block mt-3 text-xs text-gray-500">Message</label>
-        <textarea name="message" class="w-full mt-2 p-2 rounded-md border" rows="4" placeholder="Tell me about the project..." required></textarea>
-
-        <div class="mt-4 text-right">
-          <button type="submit" class="px-4 py-2 rounded-lg bg-teal-600 text-white hover:bg-teal-700">Send message</button>
-        </div>
-        <p id="form-status" class="mt-3 text-sm text-center text-gray-600"></p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<script>
-const form = document.getElementById("contactForm");
-const statusMsg = document.getElementById("form-status");
-
-form.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  statusMsg.textContent = "⏳ Sending...";
-  
-  const data = new FormData(form);
-  const response = await fetch(form.action, {
-    method: form.method,
-    body: data,
-    headers: { 'Accept': 'application/json' }
-  });
-
-  if (response.ok) {
-    statusMsg.textContent = "✅ Message sent successfully!";
-    form.reset();
-  } else {
-    statusMsg.textContent = "❌ Oops, something went wrong. Please try again.";
-  }
-});
-</script>
-      
-
-    <!-- FOOTER -->
-    <footer class="max-w-5xl mx-auto px-4 py-8 text-sm text-gray-500">
-      <div class="flex items-center justify-between">
-        <div>© <span id="year"></span> Muthayyub Mohd — Built with care.</div>
-        <div class="space-x-3">
-          <a href="https://www.linkedin.com/in/mohd-muthayyub" target="_blank" class="hover:text-teal-600">LinkedIn</a>
-          <a href="#" class="hover:text-teal-600">GitHub</a>
+    <section id="contact" class="py-24 bg-[#071321] text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-30" style="background:radial-gradient(circle at 15% 90%,rgba(34,211,197,.25),transparent 35%),radial-gradient(circle at 90% 10%,rgba(38,115,160,.25),transparent 35%)"></div>
+      <div class="container-xl relative z-10">
+        <div class="grid lg:grid-cols-[.9fr_1.1fr] gap-14">
+          <div class="reveal"><p class="eyebrow eyebrow-light">09 / Get in touch</p><h2 class="section-title mt-4">Let’s build something <span class="text-teal-300">reliable.</span></h2><p class="text-slate-400 leading-7 mt-5 max-w-md">For professional opportunities, engineering collaboration or project enquiries, feel free to reach out.</p>
+            <div class="space-y-5 mt-10">
+              <a href="mailto:mohdmuthayyub@gmail.com" class="flex items-center gap-4 group"><div class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-teal-300"><i data-lucide="mail"></i></div><div><p class="text-xs text-slate-500">Email</p><p class="text-sm font-semibold group-hover:text-teal-300">mohdmuthayyub@gmail.com</p></div></a>
+              <a href="tel:+966591130796" class="flex items-center gap-4 group"><div class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-teal-300"><i data-lucide="phone"></i></div><div><p class="text-xs text-slate-500">Phone</p><p class="text-sm font-semibold group-hover:text-teal-300">+966 591130796</p></div></a>
+              <div class="flex items-center gap-4"><div class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-teal-300"><i data-lucide="map-pin"></i></div><div><p class="text-xs text-slate-500">Location</p><p class="text-sm font-semibold">Saudi Arabia</p></div></div>
+              <a href="https://www.linkedin.com/in/mohd-muthayyub" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm text-teal-300 hover:text-white mt-2"><i data-lucide="linkedin" class="w-4 h-4"></i> Connect on LinkedIn <i data-lucide="arrow-up-right" class="w-4 h-4"></i></a>
+            </div>
+          </div>
+          <div class="glass-card rounded-3xl p-7 md:p-9 reveal">
+            <h3 class="text-2xl font-extrabold">Send an enquiry</h3><p class="text-sm text-slate-400 mt-2">Complete the form and I’ll get back to you.</p>
+            <form id="contactForm" action="https://formspree.io/f/xanppvwe" method="POST" class="mt-7 space-y-5">
+              <div class="grid sm:grid-cols-2 gap-4"><div><label class="text-xs text-slate-300">Your name</label><input name="name" required placeholder="Full name" class="mt-2 w-full rounded-xl bg-[#071321]/70 border border-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-600 outline-none focus:border-teal-300"></div><div><label class="text-xs text-slate-300">Email address</label><input type="email" name="email" required placeholder="name@company.com" class="mt-2 w-full rounded-xl bg-[#071321]/70 border border-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-600 outline-none focus:border-teal-300"></div></div>
+              <div><label class="text-xs text-slate-300">Subject</label><input name="subject" placeholder="Project enquiry / Professional opportunity" class="mt-2 w-full rounded-xl bg-[#071321]/70 border border-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-600 outline-none focus:border-teal-300"></div>
+              <div><label class="text-xs text-slate-300">Message</label><textarea name="message" rows="5" required placeholder="How can I help?" class="mt-2 w-full rounded-xl bg-[#071321]/70 border border-white/10 px-4 py-3 text-sm text-white placeholder:text-slate-600 outline-none focus:border-teal-300 resize-y"></textarea></div>
+              <button type="submit" class="btn-primary rounded-xl px-6 py-3.5 text-sm font-bold inline-flex items-center gap-2">Send message <i data-lucide="arrow-up-right" class="w-4 h-4"></i></button>
+              <p id="form-status" class="text-xs text-slate-300" role="status"></p>
+            </form>
+          </div>
         </div>
       </div>
-    </footer>
+    </section>
   </main>
 
+  <footer class="bg-[#050e18] text-slate-500 border-t border-white/10">
+    <div class="container-xl py-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <p>© <span id="year"></span> Mohammed Muthayyub Multhani. All rights reserved.</p>
+      <div class="flex items-center gap-5"><a href="#home" class="hover:text-teal-300">Back to top ↑</a><a href="/MUTHAYYUB_CV.pdf" download class="hover:text-teal-300">Download CV</a><a href="https://www.linkedin.com/in/mohd-muthayyub" target="_blank" rel="noopener" class="hover:text-teal-300">LinkedIn</a></div>
+    </div>
+  </footer>
+
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // Icons
+    if (window.lucide) lucide.createIcons();
+
+    // Mobile navigation
     const menuBtn = document.getElementById('menuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
-    menuBtn && menuBtn.addEventListener('click', ()=>{ mobileMenu.classList.toggle('hidden'); });
-     // ✅ Hide mobile menu after clicking any link
-  const mobileLinks = mobileMenu.querySelectorAll('a');
-  mobileLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll reveal animation
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Formspree contact form
+    const form = document.getElementById('contactForm');
+    const statusMsg = document.getElementById('form-status');
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      statusMsg.textContent = 'Sending your message…';
+      const submitButton = form.querySelector('button[type="submit"]');
+      submitButton.disabled = true;
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: {'Accept': 'application/json'}
+        });
+        if (response.ok) {
+          statusMsg.textContent = 'Thank you — your message has been sent.';
+          form.reset();
+        } else {
+          statusMsg.textContent = 'Unable to send right now. Please email me directly.';
+        }
+      } catch (error) {
+        statusMsg.textContent = 'Connection issue. Please email me directly.';
+      } finally {
+        submitButton.disabled = false;
+      }
     });
-  });
   </script>
 </body>
 </html>
-
